@@ -1,0 +1,11 @@
+Nivel,Actividad,Código,Hora Inicio,Hora Fin,Dia
+100-I,Clases,INDG1801 (ARP),08:30:00,10:00:00,Lunes
+100-I,Clases,INDG1801 (ARP),20:30:00,22:00:00,Lunes
+100-I,Clases,MATG1801 (CUV),08:30:00,11:00:00,Martes
+100-I,Clases,MATG1801 (CUV),20:00:00,22:30:00,Martes
+100-I,Clases,CCPG1801 (FDP),09:00:00,11:00:00,Miércoles
+100-I,Clases,CCPG1801 (FDP),20:30:00,22:30:00,Miércoles
+100-I,Clases,MATG1803 (AL),08:00:00,10:30:00,Jueves
+100-I,Clases,MATG1803 (AL),20:00:00,21:30:00,Jueves
+100-I,Clases,IDIG1802 (I01),09:00:00,11:00:00,Viernes
+100-I,Clases,IDIG1802 (I01),19:00:00,21:00:00,Viernes
